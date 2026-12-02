@@ -10,18 +10,6 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:jams-74656@siamsc.maths.ox.ac.uk
-DTSTAMP:20260127T123000Z
-DTSTART:20260127T123000Z
-DURATION:PT30M
-SUMMARY:JAMS: Electrostatic regulation of biomolecular condensates. – Jas
- per Knox
-DESCRIPTION:Speaker: Jasper Knox (Dept of Engineering Maths University of B
- ristol)\nDetails: https://www.maths.ox.ac.uk/node/74656
-LOCATION:C3\, Mathematical Institute\, University of Oxford
-URL:https://www.maths.ox.ac.uk/node/74656
-END:VEVENT
-BEGIN:VEVENT
 UID:jams-79958@siamsc.maths.ox.ac.uk
 DTSTAMP:20260210T123000Z
 DTSTART:20260210T123000Z

@@ -1,7 +1,17 @@
 {
   "source": "https://www.maths.ox.ac.uk/events/past/650",
-  "updated": "2026-11-25T01:26:46Z",
+  "updated": "2026-12-02T14:27:55Z",
   "seminars": [
+    {
+      "id": "83069",
+      "title": "Modelling phase-change electrodes for lithium-ion batteries",
+      "url": "https://www.maths.ox.ac.uk/node/83069",
+      "speaker": "Tasha Neelakandan",
+      "affiliation": "Mathematical Institute University of Oxford",
+      "room": "C3",
+      "start": "2026-12-01T12:30:00Z",
+      "end": "2026-12-01T13:00:00Z"
+    },
     {
       "id": "82762",
       "title": "Modelling brain clearance across scales",

@@ -1,7 +1,8 @@
 {
   "source": "https://www.maths.ox.ac.uk/events/list/650",
-  "updated": "2026-11-25T01:26:46Z",
-  "upcoming": [
+  "updated": "2026-12-02T14:27:55Z",
+  "upcoming": [],
+  "past": [
     {
       "id": "83069",
       "title": "Modelling phase-change electrodes for lithium-ion batteries",
@@ -11,9 +12,7 @@
       "room": "C3",
       "start": "2026-12-01T12:30:00Z",
       "end": "2026-12-01T13:00:00Z"
-    }
-  ],
-  "past": [
+    },
     {
       "id": "82762",
       "title": "Modelling brain clearance across scales",
@@ -125,16 +124,6 @@
       "affiliation": "OCIAM Oxford",
       "room": "C4",
       "start": "2026-02-10T12:30:00Z",
-      "end": null
-    },
-    {
-      "id": "74656",
-      "title": "Electrostatic regulation of biomolecular condensates.",
-      "url": "https://www.maths.ox.ac.uk/node/74656",
-      "speaker": "Jasper Knox",
-      "affiliation": "Dept of Engineering Maths University of Bristol",
-      "room": "C3",
-      "start": "2026-01-27T12:30:00Z",
       "end": null
     }
   ],
