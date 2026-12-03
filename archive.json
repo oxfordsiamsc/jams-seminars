@@ -1,6 +1,6 @@
 {
   "source": "https://www.maths.ox.ac.uk/events/past/650",
-  "updated": "2026-12-02T14:27:55Z",
+  "updated": "2026-12-03T16:17:38Z",
   "seminars": [
     {
       "id": "83069",
@@ -10,7 +10,8 @@
       "affiliation": "Mathematical Institute University of Oxford",
       "room": "C3",
       "start": "2026-12-01T12:30:00Z",
-      "end": "2026-12-01T13:00:00Z"
+      "end": "2026-12-01T13:00:00Z",
+      "slides": "https://people.maths.ox.ac.uk/siamsc/assets/slides/neelakandan_jams_2026-12-01.pdf"
     },
     {
       "id": "82762",

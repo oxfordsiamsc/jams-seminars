@@ -1,6 +1,6 @@
 {
   "source": "https://www.maths.ox.ac.uk/events/list/650",
-  "updated": "2026-12-02T14:27:55Z",
+  "updated": "2026-12-03T16:17:38Z",
   "upcoming": [],
   "past": [
     {
@@ -11,7 +11,8 @@
       "affiliation": "Mathematical Institute University of Oxford",
       "room": "C3",
       "start": "2026-12-01T12:30:00Z",
-      "end": "2026-12-01T13:00:00Z"
+      "end": "2026-12-01T13:00:00Z",
+      "slides": "https://people.maths.ox.ac.uk/siamsc/assets/slides/neelakandan_jams_2026-12-01.pdf"
     },
     {
       "id": "82762",
@@ -128,6 +129,17 @@
     }
   ],
   "slides": [
+    {
+      "id": "83069",
+      "title": "Modelling phase-change electrodes for lithium-ion batteries",
+      "url": "https://www.maths.ox.ac.uk/node/83069",
+      "speaker": "Tasha Neelakandan",
+      "affiliation": "Mathematical Institute University of Oxford",
+      "room": "C3",
+      "start": "2026-12-01T12:30:00Z",
+      "end": "2026-12-01T13:00:00Z",
+      "slides": "https://people.maths.ox.ac.uk/siamsc/assets/slides/neelakandan_jams_2026-12-01.pdf"
+    },
     {
       "id": "82762",
       "title": "Modelling brain clearance across scales",
